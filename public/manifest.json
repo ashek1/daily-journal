@@ -1,11 +1,22 @@
 {
   "short_name": "My Journal",
-  "name": "Daily Journal",
+  "name": "Daily Journal - Track Your Day",
+  "description": "A personal daily journal to track spiritual practice, work, family and growth",
   "icons": [
-    { "src": "favicon.ico", "sizes": "64x64", "type": "image/x-icon" }
+    {
+      "src": "android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ],
   "start_url": ".",
   "display": "standalone",
   "theme_color": "#4f46e5",
-  "background_color": "#eef2ff"
+  "background_color": "#eef2ff",
+  "orientation": "portrait"
 }
